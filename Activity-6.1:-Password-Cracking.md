@@ -2,7 +2,7 @@ This lab involved cracking password hashes from `/etc/shadow` using JtR and hash
 
 ### `/etc/shadow`
 
-__First__, the hashes were copied from `/etc/shadow` over ssh,
+__First__, the hashes were copied from `/etc/shadow` over ssh.
 
 `/etc/shadow` entries are divided into several parts including the _username_, the hashing _algorithm_, the _salt_ used, and the _hash_ itself.  
 
