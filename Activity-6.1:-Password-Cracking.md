@@ -9,7 +9,7 @@ __First__, the hashes were copied from `/etc/shadow` over ssh,
 The entries are formatted as such: \
 username:$algorithm_designator$number_of_rounds$salt$salted_hash
 \
-\
+ \
 \
 ### unshadow
 
