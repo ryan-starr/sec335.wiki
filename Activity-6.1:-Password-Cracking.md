@@ -9,7 +9,8 @@ __First__, the hashes were copied from `/etc/shadow` over ssh,
 The entries are formatted as such: \
 username:$algorithm_designator$number_of_rounds$salt$salted_hash
 \
-
+\
+\
 ### unshadow
 
 The `unshadow` util is used to merge the `/etc/passwd` file with the `/etc/shadow` file.  This results in a file that can be used by JohntheRipper to crack the hash and return a plain text password.  
@@ -17,7 +18,8 @@ The `unshadow` util is used to merge the `/etc/passwd` file with the `/etc/shado
 Syntax: \
 `unshadow etc_passwd.txt etc_shadow.txt > unshadowed.txt`
 \
-
+\
+\
 ### JtR and Hashcat
 
 __JohntheRipper__ will take the unshadowed file and return a plain text password.  It calculates the hashing algorithm automatically based on the input, so you only need the unshadowed hashes and a wordlist to run JtR against.
