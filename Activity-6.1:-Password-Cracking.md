@@ -25,7 +25,7 @@ __JohntheRipper__ will take the unshadowed file and return a plain text password
 __Hashcat__ is generally faster and more versatile, albeit slightly harder to use because it requires more input for the command.  Hashcat requires a `-m` option for specifying the hashing algorithm being cracked.  You can also specify an attack type with `-a`, where 0 will simply run against a wordlist.
 
 Syntax: \
-`john unshadowed.txt --wordlist=wordlist.txt`
+`john unshadowed.txt --wordlist=wordlist.txt` \
 `hashcat -m algorithm_code -a 0 -o output_file.txt unshadowed.txt wordlist.txt`
 
 [algorithm codes and other info about /etc/shadow files](https://www.cyberciti.biz/faq/understanding-etcshadow-file/)
